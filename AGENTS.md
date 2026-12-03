@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+
+- Keep the sample catalog and in-memory cart in a browser-safe storefront module while no commerce provider is connected; never present the preview cart as a live checkout.
